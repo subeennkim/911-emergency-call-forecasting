@@ -1,0 +1,9 @@
+# Do not publish original call-level records, credentials, or workspace state.
+data/911.csv
+911.csv
+# Review output/ before committing newly generated results.
+.Rhistory
+.RData
+.Rproj.user/
+.env
+.DS_Store

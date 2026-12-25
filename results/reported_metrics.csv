@@ -1,0 +1,17 @@
+metric,value,source_page,scope
+ADF statistic,-8.93,5,original full series
+ADF p-value report lower bound,0.01,5,original full series
+MA1,-0.7211,5,original ARIMA summary
+MA2,-0.2571,5,original ARIMA summary
+SAR1,0.1192,5,original ARIMA summary
+SAR2,0.1027,5,original ARIMA summary
+AIC,19892.69,5,original ARIMA summary
+AICc,19892.73,5,original ARIMA summary
+BIC,19919.87,5,original ARIMA summary
+Ljung-Box p-value,0.101,6,original residual diagnostics
+Train RMSE,86.52630,6,original holdout evaluation
+Train MAE,47.81004,6,original holdout evaluation
+Train MAPE,12.13206,6,original holdout evaluation
+Test RMSE,88.75723,6,original holdout evaluation
+Test MAE,48.63606,6,original holdout evaluation
+Test MAPE,382.13423,6,original holdout evaluation
