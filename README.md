@@ -2,7 +2,7 @@
 
 **Exploring recurring emergency-call patterns and short-term demand forecasting in Montgomery County, Pennsylvania.**
 
-Individual final project for STAT302 (Time Series Analysis). See the [final report](reports/original-report.pdf) for the full study.
+Individual final project for STAT302 (Time Series Analysis). See the [final report](reports/original-report.pdf) for the full study. This repository contains analysis code reconstructed based on the original coursework report to improve reproducibility.
 
 ## Research questions
 
